@@ -1,0 +1,12 @@
+window.BATCHES = (window.BATCHES || []).concat([{ id:"2026-12-02", date:"2026-12-02", testable:true, words:[
+{word:"garment", phonetic:"/ˈɡɑːmənt/", meaning:"n. 衣服，服装（一件）（消费与制造业话题）", example:"The fashion industry produces billions of garments a year, many of which are worn only a few times.（时尚产业每年生产数十亿件衣物，其中很多只被穿过几次。）", mnemonic:"gar- 与 garnish（装饰）同源，garment 就是往身上添的那件“装饰”。"},
+{word:"fabric", phonetic:"/ˈfæbrɪk/", meaning:"n. 布料，织物；结构（制造业、建筑话题）", example:"Cheap synthetic fabrics shed microplastics every time they are washed.（廉价合成布料每次清洗都会脱落微塑料。）", mnemonic:"fabric 本义“搭起来的东西”，织出来的布；同源 fabricate（编造、制造）。"},
+{word:"fast fashion", phonetic:"/fɑːst ˈfæʃn/", meaning:"n. 快时尚（消费与环境话题）", example:"Fast fashion keeps prices low by shortening the time from design to shelf to a few weeks.（快时尚把从设计到上架的时间压缩到几周，以此维持低价。）", mnemonic:"fast（快）+ fashion（时尚），相当于“服装界的快餐”。"},
+{word:"sustainable fashion", phonetic:"/səˈsteɪnəbl ˈfæʃn/", meaning:"n. 可持续时尚（环境话题）", example:"Sustainable fashion costs more upfront but reduces waste and water use over time.（可持续时尚前期更贵，但长期能减少浪费和用水。）", mnemonic:"sustain（撑住）+ able（能）→ 能一直撑下去的时尚。"},
+{word:"wardrobe", phonetic:"/ˈwɔːdrəʊb/", meaning:"n. 衣橱；全部衣物（生活与消费话题）", example:"Many people own a wardrobe full of clothes but still feel they have nothing to wear.（很多人衣橱里塞满衣服，却仍觉得没得穿。）", mnemonic:"ward（看守）+ robe（长袍）→ 看守袍子的柜子。"},
+{word:"textile", phonetic:"/ˈtekstaɪl/", meaning:"n. 纺织品；纺织业（制造业与贸易话题）", example:"The textile industry is one of the largest consumers of water worldwide.（纺织业是全球最大的用水行业之一。）", mnemonic:"text（编织）+ -ile → 编织出来的东西；与 texture（质地）同源。"},
+{word:"tailor", phonetic:"/ˈteɪlə(r)/", meaning:"v. 量身定制，调整；n. 裁缝（教育、商业话题）", example:"Teachers should tailor their lessons to the needs of different students.（教师应当根据不同的学生需求来调整课程。）", mnemonic:"tailor 剪布做衣 → 把方案“剪”到刚好合身。"},
+{word:"second-hand", phonetic:"/ˌsekənd ˈhænd/", meaning:"adj. 二手的（消费与环保话题）", example:"Buying second-hand clothes extends a garment’s life and keeps it out of landfill.（买二手衣服能延长衣物寿命，让它不进填埋场。）", mnemonic:"第二手接过来的 → 二手。"},
+{word:"dress code", phonetic:"/dres kəʊd/", meaning:"n. 着装规范（职场与学校话题）", example:"A strict dress code can distract schools from the real purpose of education.（严格的着装规范可能让学校偏离教育的真正目的。）", mnemonic:"dress（穿）+ code（规则）→ 穿衣规则。"},
+{word:"fashion industry", phonetic:"/ˈfæʃn ˈɪndəstri/", meaning:"n. 时尚产业（商业与环境话题）", example:"The fashion industry employs millions but is also a major source of pollution.（时尚产业雇佣了数百万人，但也是主要污染源之一。）", mnemonic:"fashion + industry，把“潮流”当成一条流水线产业。"}
+]}]); 
