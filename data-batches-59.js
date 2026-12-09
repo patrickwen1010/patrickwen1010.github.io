@@ -1,0 +1,12 @@
+window.BATCHES = (window.BATCHES || []).concat([{ id:"2026-12-09", date:"2026-12-09", testable:true, words:[
+{word:"water scarcity", phonetic:"/ˈwɔːtə ˈskeəsəti/", meaning:"n. 水资源短缺（环境与资源类写作高频）", example:"Water scarcity forces cities to ration supplies and invest in costly infrastructure.（水资源短缺迫使城市限量供水并投资昂贵的基础设施。）", mnemonic:"water（水）+ scarcity（稀缺，scarce 的名词）→ 水不够用了。"},
+{word:"water pollution", phonetic:"/ˈwɔːtə pəˈluːʃn/", meaning:"n. 水污染（环境治理与公共健康话题）", example:"Industrial waste dumped into rivers causes serious water pollution.（倾倒入河的工业废料造成严重的水污染。）", mnemonic:"water（水）+ pollution（污染，pollute 的名词）→ 水体被弄脏。"},
+{word:"wastewater", phonetic:"/ˈweɪstwɔːtə/", meaning:"n. 废水（环保技术与城市管理写作）", example:"Treating wastewater properly prevents pollutants from reaching drinking sources.（妥善处理废水能防止污染物进入饮用水源。）", mnemonic:"waste（废弃）+ water（水）→ 用完待处理的脏水。"},
+{word:"desalination", phonetic:"/ˌdiːsælɪˈneɪʃn/", meaning:"n. 海水淡化（资源技术与沿海城市话题）", example:"Desalination can supply coastal cities, but it consumes huge amounts of energy.（海水淡化能供给沿海城市，但耗能巨大。）", mnemonic:"de-（去掉）+ sal（盐，同 salt）+ -ation → 把盐从海水里拿走。"},
+{word:"groundwater", phonetic:"/ˈgraʊndwɔːtə/", meaning:"n. 地下水（资源与地质类写作）", example:"Over-pumping groundwater lowers the water table and can cause land to sink.（过度抽取地下水会降低地下水位，甚至导致地面沉降。）", mnemonic:"ground（地面）+ water（水）→ 藏在地底下的水。"},
+{word:"reservoir", phonetic:"/ˈrezəvwɑː/", meaning:"n. 水库，蓄水池（基础设施与水安全话题）", example:"The city built a new reservoir to store water for the dry season.（该市新建了一座水库，为旱季蓄水。）", mnemonic:"re-（回）+ serv（保存，同 reserve）→ 把水“存起来”的地方。"},
+{word:"irrigation", phonetic:"/ˌɪrɪˈgeɪʃn/", meaning:"n. 灌溉（农业与粮食安全写作）", example:"Drip irrigation saves water by delivering it directly to plant roots.（滴灌把水直接送到植物根部，从而节约用水。）", mnemonic:"ir-（进入）+ rig（浇湿，同 irrigate）→ 把水引进田里。"},
+{word:"sanitation", phonetic:"/ˌsænɪˈteɪʃn/", meaning:"n. 卫生设施，环境卫生（公共健康与发展话题）", example:"Poor sanitation is a leading cause of disease in crowded settlements.（卫生设施匮乏是拥挤聚居区疾病的主要成因。）", mnemonic:"sanit（洁净健康，同 sanitary）+ -ation → 让环境变干净的一整套系统。"},
+{word:"water footprint", phonetic:"/ˈwɔːtə ˈfʊtprɪnt/", meaning:"n. 水足迹（可持续消费与环保写作）", example:"Beef has a far larger water footprint than vegetables.（牛肉的水足迹远大于蔬菜。）", mnemonic:"water（水）+ footprint（脚印）→ 你的消费在地球上留下的“水的脚印”，可与 digital footprint 对照记。"},
+{word:"freshwater", phonetic:"/ˈfreʃwɔːtə/", meaning:"n. 淡水（资源分布与水危机话题）", example:"Only about three percent of the world's water is freshwater.（全球只有约百分之三的水是淡水。）", mnemonic:"fresh（新鲜的、不含盐的）+ water（水）→ 能直接喝的水。"}
+]}]);
