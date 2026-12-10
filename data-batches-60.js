@@ -1,7 +1,7 @@
 window.BATCHES = (window.BATCHES || []).concat([
 { id:"2026-12-10", date:"2026-12-10", testable:true, words:[
 {word:"watershed", phonetic:"/ˈwɔːtəʃed/", meaning:"n. 流域；分水岭（环境与地理类写作高频，也喻指转折点）", example:"Protecting the watershed upstream is far cheaper than cleaning polluted water downstream.（保护上游流域远比治理下游污水便宜。）", mnemonic:"water + shed（分流、倾泻）→ 水从这里分流出去的一整片地；引申“分水岭＝转折点”。"},
-{word:"aquifer", phonetic:"/ˈækwɪfə/", meaning:"a. 含水层、地下蓄水层（水资源与地质类话题）", example:"The aquifer beneath the plain stores rainwater that took decades to accumulate.（平原下的含水层储存着花几十年才积聚起来的雨水。）", mnemonic:"aqui（水，同 aquatic 水生的）+ fer（携带）→ 带水的岩层。"},
+{word:"aquifer", phonetic:"/ˈækwɪfə/", meaning:"n. 含水层、地下蓄水层（水资源与地质类话题）", example:"The aquifer beneath the plain stores rainwater that took decades to accumulate.（平原下的含水层储存着花几十年才积聚起来的雨水。）", mnemonic:"aqui（水，同 aquatic 水生的）+ fer（携带）→ 带水的岩层。"},
 {word:"dam", phonetic:"/dæm/", meaning:"n. 水坝；v. 筑坝拦水（基础设施与生态争议）", example:"The dam supplies hydropower but blocks fish migration.（这座水坝提供水电，却阻断了鱼类洄游。）", mnemonic:"谐音“挡” → 把水挡住的那道墙。"},
 {word:"water supply", phonetic:"/ˈwɔːtə səˈplaɪ/", meaning:"n. 供水（城市管理与公共健康）", example:"Rapid urban growth puts enormous pressure on the water supply.（城市快速扩张给供水带来巨大压力。）", mnemonic:"water + supply（供应）→ 一路送到家里水龙头的水。"},
 {word:"water treatment plant", phonetic:"/ˈwɔːtə ˈtriːtmənt plɑːnt/", meaning:"n. 水处理厂（环保技术与市政设施）", example:"The city upgraded its water treatment plant to remove micro-pollutants.（该市升级了水处理厂，以去除微量污染物。）", mnemonic:"treat（处理，同 treatment）+ plant（工厂）→ 把脏水“治好”的厂。"},
